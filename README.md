@@ -1,16 +1,16 @@
 ### Hi, I'm Samir
 
-IT student at Misr University for Science and Technology (MUST), Egypt. I publish my practice projects here.
+IT student at Misr University for Science and Technology (MUST), Egypt.
 
 **Cybersecurity basics**
 - Linux and networking fundamentals
 - Web security basics
-- Building my first security projects here
 
 **Software Testing**
-- Software Testing Trainee at DEPI (automation track: Java, Selenium, Postman)
+- Former Software Testing Trainee at DEPI (automation track: Java, Selenium, Postman)
 - Paid testing work on Test IO, with bug reports and badges
-- Automation and API testing projects, published here
+
+Looking for a software testing / QA or cybersecurity internship for summer 2027.
 
 Portfolio: [samirelkes-portfolio.vercel.app](https://samirelkes-portfolio.vercel.app/)
 
